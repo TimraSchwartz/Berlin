@@ -1,0 +1,106 @@
+body{
+    background-color: lightskyblue;
+    margin: 15px;
+}
+
+.myred{
+    color: crimson;
+    text-align: center;
+    background-color: beige;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+   
+}
+
+.myphoto{
+   height: 280px;
+   border-radius: 30px;
+   display: block;
+   margin:auto 
+
+}
+
+p{
+    font-size: 20px;
+    text-align: left;
+    color: #222222;
+    margin-top: 5px;
+}
+
+.mymaroon{
+    color:darkred ;
+    text-align: left;
+    margin-bottom: 5px;
+}   
+
+.berlinphotos img{
+   width: 280px;
+   height: 320px;
+   border-radius: 30px;
+}
+
+.berlinphotos{
+    display: flex;
+    justify-content: left;
+    gap: 60px;
+    margin-bottom: 5px;
+    
+}
+
+.p1{
+    font-size: 16px;
+    text-align: left;
+    color: #222222;
+    margin-top: 5px;
+}
+
+.sightseeing{
+    font-size: 20px;
+    text-align: left;
+    color: #222222;
+    margin-top: 5px;
+}
+ol.sightseeing{
+    font-size: 20px;
+    text-align: left;
+    color: maroon;
+    margin-top: 5px;
+}
+
+.p2{
+    font-size: 20px;
+    text-align: left;
+    color: maroon;
+    margin-bottom: 5px;
+}
+
+.p3{
+    font-size: 18px;
+    text-align: left;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+.museums th, .museums td {
+border: 1px solid black;
+padding: 10px;    
+text-align: left;
+}
+
+.museums{
+border-collapse: collapse;   
+ width: 80%;
+}
+
+.museums th{
+ color: darkred;
+}
+
+.museums td {
+color: #222222;    
+}
+
+li{
+  scroll-margin-top: 200px;  
+}
